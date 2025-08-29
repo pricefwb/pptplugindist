@@ -1,0 +1,24 @@
+name: 目录
+version: 1.0.0
+categories:
+  - category: 示例
+    folder: example
+    plugins:
+      - name: 例子
+        id: example#example # 类名#插件名 格式，确保唯一
+        file: example.yaml
+  - category: 题型
+    folder: question
+    plugins:
+      - name: 选择题
+        id: question#multiple-choice
+        file: multiple-choice.yaml
+      - name: 填空题
+        id: question#fill-in-the-blank
+        file: fill-in-the-blank.yaml
+  - category: 触发器
+    folder: trigger
+    plugins:
+      - name: 等待教师
+        id: trigger#wait-teacher
+        file: wait-teacher.yaml

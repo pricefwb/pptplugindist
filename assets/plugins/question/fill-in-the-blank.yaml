@@ -1,0 +1,16 @@
+name: 填空题插件
+description: 填空题插件
+version: 1.0.0
+fields:
+  - name: blanks
+    alias: 填空列表
+    type: array
+    item:
+      type: object
+      properties:
+        - name: textBox
+          alias: 文本框
+          type: link
+        - name: correctAnswer
+          alias: 正确答案
+          type: string

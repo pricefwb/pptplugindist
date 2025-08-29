@@ -1,0 +1,62 @@
+name: Example Plugin
+alias: 示例插件
+description: Example plugin
+version: 1.0.0
+fields:
+  - name: bool
+    alias: 布尔值
+    type: bool
+    tip: "这是一个布尔值字段"
+    default: true
+    required: true
+  - name: number
+    alias: 数字
+    type: number
+    tip: "这是一个数字字段"
+    default: 10
+    required: false
+  - name: string
+    alias: 字符串
+    type: string
+    default: "Default String"
+    required: true
+  - name: enum
+    alias: 枚举
+    type: enum
+    default: "Option2"
+    required: true
+    range:
+      - Option1
+      - Option2
+      - Option3
+  - name: link
+    type: link
+    required: true
+  - name: object
+    type: object
+    required: true
+    properties:
+      - name: keyNumber
+        type: number
+        default: 1
+      - name: keyString
+        type: string
+        default: "Default String"
+  - name: objectArray
+    type: array
+    required: true
+    item:
+      type: object
+      properties:
+        - name: keyNumber
+          type: number
+          default: 1
+        - name: keyString
+          type: string
+          default: "Default String"
+  - name: array
+    type: array
+    required: true
+    item:
+      type: string
+      default: "Default Item"

@@ -1,0 +1,8 @@
+name: 等待教师
+description: 等待教师
+version: 1.0.0
+fields:
+  - name: timeout
+    alias: 超时时间
+    type: number
+    default: 20
